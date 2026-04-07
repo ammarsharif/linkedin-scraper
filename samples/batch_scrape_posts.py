@@ -104,6 +104,8 @@ async def main():
                 if profile_name == "Unknown":
                     try:
                         import re
+import utils.transport
+import utils.session
                         # Navigate to profile page to get the title
                         await browser.page.goto(profile_url, wait_until='domcontentloaded', timeout=30000)
                         await asyncio.sleep(2)
